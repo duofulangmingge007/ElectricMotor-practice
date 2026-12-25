@@ -82,6 +82,7 @@ int main(void)
 
   /* USER CODE BEGIN SysInit */
   //用户测试
+  //用户测试—dev
   /* USER CODE END SysInit */
 
   /* Initialize all configured peripherals */
