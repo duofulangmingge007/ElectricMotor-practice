@@ -1,0 +1,28 @@
+# Keil 编译输出
+MDK-ARM/ElectricMotor-practice/
+MDK-ARM/DebugConfig/
+*.uvguix.*
+*.axf
+*.hex
+*.bin
+*.map
+*.htm
+*.build_log.htm
+*.o
+*.d
+*.crf
+*.lst
+*.lnp
+*.dep
+*.sct
+
+# 日志
+*.log
+*.lock
+
+# 本机 VS Code 配置
+.vscode/
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
