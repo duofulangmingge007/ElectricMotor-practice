@@ -81,7 +81,7 @@ int main(void)
   SystemClock_Config();
 
   /* USER CODE BEGIN SysInit */
-
+  //用户测试
   /* USER CODE END SysInit */
 
   /* Initialize all configured peripherals */
